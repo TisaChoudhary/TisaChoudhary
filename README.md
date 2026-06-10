@@ -1,16 +1,20 @@
-## Hi there 👋
+TISA CHOUDHARY
 
-<!--
-**TisaChoudhary/TisaChoudhary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+4th Year B.Tech Computer Science Student at SRM University
+ CGPA-9.2
 
-Here are some ideas to get you started:
+ BUILDING SOLUTION WITH CODE AI AND CREATIVITY
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ ABOUT ME 
+ I AM NOT JUST LEARNING TO CODE.
+ I BUILD PROJECTS THAT SOLVE REAL LIFE PROBLEMS.
+ From healthcare assistants and deepfake detection systems to full-stack web applications, I enjoy transforming ideas into products people can actually use.
+
+ CURRRENTLY EXPLORING:
+ Artificial Intelligence
+ Machine Learning
+ FULL stack Development
+
+
+ 
+ Learn-Build-Improve-Repeat
